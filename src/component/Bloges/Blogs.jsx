@@ -12,7 +12,7 @@ const Blogs = ({ handleAddToFavorites, favorites }) => {
 
     return (
         <div className=''>
-            <div className="bloges-container flex p-4">
+            {/* <div className="bloges-container flex p-4">
                 <div className='w-[46%]'>
                     <h2 className='text-2xl font-semibold '>Items</h2>
                 </div>
@@ -21,7 +21,7 @@ const Blogs = ({ handleAddToFavorites, favorites }) => {
                     <h2 className='text-2xl font-semibold'>Time Left</h2>
                     <h2 className='text-2xl font-semibold'>Bid Now</h2>
                 </div>
-            </div>
+            </div> */}
 
             <div className="all-gallery flex flex-col">
                 {
