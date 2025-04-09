@@ -4,7 +4,7 @@ import BannerImg from "../../assets/Banner-min.jpg"
 const Manu = () => {
     return (
         <div className=''>
-            <div className="card image-full mt-6">
+            <div className="card image-full mt-10">
                 <figure>
                 <img src={BannerImg} alt="Banner"/>
                 </figure>
