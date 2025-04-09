@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "Vintage 35mm film camera in working condition.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 15,
+    "image": "https://i.ibb.co/yBY2fCd/leica-camera.jpg"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "Classic rock collection of 30 records from the 70s.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co/3YPGXcC/gibson-guitar.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "The original Apple personal computer from 1984.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 20,
+    "image": "https://i.ibb.co/sJyXzRK/apple-macintosh.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "A luxury dive watch crafted with precision and heritage.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co/Zp7vnT0/rolex-submariner.jpg"
+  },
+  {
+    "id": 5,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "Rare first edition of a literary classic from the 1920s.",
+    "currentBidPrice": 2580,
+    "timeLeft": "2 Days left",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co/bgykFQp/great-gatsby-book.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "Iconic lounge chair design from the mid-20th century.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co/YT48S1B/eames-chair.jpg"
+  }
+]
+
+  

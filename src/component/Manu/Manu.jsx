@@ -1,22 +1,33 @@
 import React from 'react';
+import BannerImg from "../../assets/Banner-min.jpg"
 
 const Manu = () => {
     return (
-        <div>
-            <div className="card bg-base-100 image-full shadow-sm">
+        <div className=''>
+            <div className="card image-full mt-6">
                 <figure>
-                    <img
-                    src='./assete/Banner-min.jpg'
-                    // src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                    alt="Shoes" />
+                <img src={BannerImg} alt="Banner"/>
                 </figure>
-                <div className="card-body">
-                    <h2 className="card-title">Card Title</h2>
-                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                    <div className="card-actions">
-                    <button className="btn btn-primary">Buy Now</button>
+                {/* <div className="card-body mt-10 liain">
+                    <h2 className="card-title text-4xl">Bid on Unique Items from Around the World</h2>
+                    <p>Discover rare collectibles, luxury goods, and vintage treasures in our curated auctions</p>
+                    
+                    <div className="">
+                    <button className="btn bg-white text-black w-60 rounded-full p-5 ">Explore Auctions</button>
                     </div>
-                </div>
+                </div> */}
+                <div className="card-body flex justify-start item-center  mt-10 space-y-6 md:px-0 pl-6">
+                    <h2 className="card-title text-4xl font-bold text-[#ffff]">
+                        Bid on Unique Items from Around the World
+                    </h2>
+                    <p className="text-lg font-sembold text-[#ffff]">
+                        Discover rare collectibles, luxury goods, and vintage treasures in our curated auctions.
+                    </p>
+                    <button className="btn bg-white text-black w-64 rounded-full py-4 px-8 shadow  transition">
+                        Explore Auctions
+                    </button>
+                    </div>
+
                 </div>
 
             </div>
