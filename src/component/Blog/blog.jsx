@@ -23,7 +23,7 @@ const Blog = ({ item, handleAddToFavorites, favorites }) => {
                 <p className="text-gray-600 w-[18%] text-xl font-bold text-center">${item.currentBidPrice}</p>
                 <p className="text-gray-600 w-[18%] text-xl font-bold text-center">{item.timeLeft}</p>
                 <button
-                    className={`w-[18%] text-xl px-4 py-2 rounded-md 
+                    className={`w-[18%] text-xl space-y-4 px-4 py-2 rounded-md 
                         ${isDisabled || isAlreadyFav 
                         ? 'text-gray-400 cursor-not-allowed' 
                         : 'text-red-500 hover:scale-110 transition duration-200'}`}

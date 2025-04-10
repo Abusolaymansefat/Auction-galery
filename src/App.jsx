@@ -1,5 +1,6 @@
 import './App.css';
 import Blogs from './component/Bloges/Blogs';
+import Footer from './component/Footer/Footer';
 import Manu from './component/Manu/Manu';
 import Navbar from './component/Navbar/Navbar';
 import { useState } from 'react';
@@ -17,6 +18,7 @@ function App() {
     <>
       <Navbar />
       <Manu />
+      
 
       <div className="bg-[#f3f6fb] min-h-screen py-10 px-4">
         <div className="max-w-7xl mx-auto">
@@ -24,9 +26,9 @@ function App() {
           <p className="text-gray-600 text-2xl mt-2">Discover and bid on extraordinary items</p>
 
           <div className="flex flex-col md:flex-row gap-6 mt-6">
-            {/* Left - Auctions List */}
-            <div className=" bg-white rounded-lg shadow-md p-4">
-              {/* Table Header */}
+            
+            <div className=" w-[75%] bg-white rounded-lg shadow-md p-4">
+             
               <div className="grid grid-cols-4 font-semibold border-b pb-2 mb-3 text-[#000000]">
                 <div className='w-[46%]'>Items</div>
                 <div className='w-[18%]'>Current Bid</div>
@@ -37,9 +39,9 @@ function App() {
               <Blogs handleAddToFavorites={handleAddToFavorites} favorites={favorites} />
             </div>
 
-            {/* Right - Favorites */}
-            <div className="md:w-1/4 w-full bg-white rounded-lg shadow-md p-4 h-fit mt-2">
-              <h2 className="text-xl font-semibold flex items-center gap-2 text-[#1f2c4d] mb-2">
+           
+            <div className="md:w-1/4 w-[25%] bg-white rounded-lg shadow-md p-4 space-y-5 h-fit mt-10">
+              <h2 className="text-xl  font-semibold flex items-center gap-2 text-[#1f2c4d] mb-2">
                 ❤️ Favorite Items
               </h2>
 
@@ -60,7 +62,7 @@ function App() {
                     ))}
                   </ul>
                   <p className="mt-4 font-bold text-gray-800">
-                    Total bids Amount: <span className="text-black">${totalFavoritePrice}</span>
+                    Total bids Amount: <span className="text-black font-Bold">${totalFavoritePrice}</span>
                   </p>
                 </>
               )}
@@ -68,6 +70,8 @@ function App() {
           </div>
         </div>
       </div>
+
+      <Footer></Footer>
     </>
   );
 }
